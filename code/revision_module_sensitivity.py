@@ -4,10 +4,11 @@ Computes Guney closest-distance proximity (paper's P4 method: degree-preserving
 randomisation of the drug-target set, disease module fixed) for GLP1R (semaglutide)
 and GLP1R+GIPR (tirzepatide) against 5 disease-module definitions."""
 import csv, gzip, random, importlib.util, pickle, os, sys
+from pathlib import Path
 import numpy as np
 import networkx as nx
 
-D = "/sessions/zen-wonderful-turing/mnt/药物重定位/Date/"
+D = str(Path(__file__).resolve().parent) + "/"
 os.chdir(D)
 _P = importlib.util.spec_from_file_location("p23", "D6_MASH_NASH_P2_3_coexpression_integration.py")
 p23 = importlib.util.module_from_spec(_P); _P.loader.exec_module(p23)
