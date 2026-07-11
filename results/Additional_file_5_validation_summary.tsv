@@ -1,6 +1,6 @@
-cohort	contrast	signature_genes	signature_spearman	permutation_p	genomewide_spearman	up_lowered%/down_raised%
-GSE135251 (internal)	NAFLD-spectrum vs control	576	-0.261	5e-4	-0.155	70/53
-GSE135251 (internal)	NASH vs control	581	-0.262	5e-4	-0.161	69/52
-GSE135251 (internal)	advanced F3-F4 vs control	589	-0.306	5e-4	-0.186	73/60
-GSE162694 (external)	NASH (F0-F4) vs control	35	-0.057	0.39 (ns; few DEGs)	-0.350	60/67
-GSE162694 (external)	advanced F3-F4 vs control	938	-0.374	5e-4	-0.333	75/59
+cohort	contrast	disease_n	comparator_n	signature_genes	DESeq2_signature_rho	genomewide_rho	primary_sample_label_perm_p	secondary_gene_label_perm_p	up_genes_lowered_pct	notes
+GSE135251 (internal)	MASLD/MASH spectrum vs control	206	10	899	-0.221	-0.148	0.13	5e-4	72	internal drug-side sample-label permutation
+GSE135251 (internal)	NASH vs control	155	10	916	-0.219	-0.156	0.12	5e-4	72	internal drug-side sample-label permutation
+GSE135251 (internal)	advanced F3-F4 vs control	68	10	922	-0.226	-0.185	0.12	5e-4	73	internal drug-side sample-label permutation
+GSE162694 (external, age/sex-adjusted)	advanced F3-F4 vs non-fibrotic (prespecified)	20	66	595	-0.035	-0.222	0.08	0.19	74	primary p from age/sex-adjusted OLS (observed rho=-0.168); DESeq2 signature-level rho=-0.035 (ns)
+GSE162694 (external, age/sex-adjusted)	NAS>=4 vs normal (exploratory)	53	31	95	-0.132	-0.324	0.005	0.10	83	exploratory; primary p from age/sex-adjusted OLS (observed rho=-0.363); DESeq2 signature-level rho=-0.132
