@@ -1,0 +1,24 @@
+Drug	Benchmark_class	Target_gene	Target_source	MASH_status	Selection_criterion
+resmetirom	positive_direct	THRB	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+obeticholic_acid	positive_direct	NR1H4	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+pioglitazone	positive_direct	PPARG	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+lanifibranor	positive_direct	PPARA	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+lanifibranor	positive_direct	PPARD	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+lanifibranor	positive_direct	PPARG	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+elafibranor	positive_direct	PPARA	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+elafibranor	positive_direct	PPARD	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+cenicriviroc	positive_direct	CCR2	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+cenicriviroc	positive_direct	CCR5	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+aramchol	positive_direct	SCD	ChEMBL; literature	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+firsocostat	positive_direct	ACACA	ChEMBL; literature	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+saroglitazar	positive_direct	PPARA	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+saroglitazar	positive_direct	PPARG	DrugBank; ChEMBL	known MASH-active (approved or in MASH/NASH trials)	direct target with established MASH efficacy/development
+salbutamol	negative	ADRB2	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+loratadine	negative	HRH1	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+sildenafil	negative	PDE5A	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+omeprazole	negative	ATP4A	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+sumatriptan	negative	HTR1B	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+propranolol	negative	ADRB1	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+tamsulosin	negative	ADRA1A	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+donepezil	negative	ACHE	DrugBank	no MASH indication or mechanism	target unrelated to hepatic/metabolic disease; no MASH rationale
+semaglutide	positive_indirect	GLP1R	DrugBank; ChEMBL	MASH-active but indirect mechanism (focal drug)	clinically MASH-active but hepatocyte target sparse

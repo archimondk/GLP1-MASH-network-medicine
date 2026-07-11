@@ -1,0 +1,20 @@
+Drug	Drug_class	Target_gene	Target_source	Direct_target	Evidence_note
+semaglutide	GLP-1RA	GLP1R	DrugBank; ChEMBL	Yes	GLP-1 receptor agonist (DrugBank/ChEMBL primary target)
+liraglutide	GLP-1RA	GLP1R	DrugBank; ChEMBL	Yes	GLP-1 receptor agonist
+dulaglutide	GLP-1RA	GLP1R	DrugBank; ChEMBL	Yes	GLP-1 receptor agonist
+exenatide	GLP-1RA	GLP1R	DrugBank; ChEMBL	Yes	GLP-1 receptor agonist
+lixisenatide	GLP-1RA	GLP1R	DrugBank; ChEMBL	Yes	GLP-1 receptor agonist
+tirzepatide	GIP/GLP-1_dual	GLP1R	DrugBank; ChEMBL	Yes	dual agonist, GLP-1 receptor arm
+tirzepatide	GIP/GLP-1_dual	GIPR	DrugBank; ChEMBL	Yes	dual agonist, GIP receptor arm
+sitagliptin	DPP-4i	DPP4	DrugBank; ChEMBL; TTD	Yes	DPP-4 inhibitor (comparator)
+linagliptin	DPP-4i	DPP4	DrugBank; ChEMBL; TTD	Yes	DPP-4 inhibitor (comparator)
+saxagliptin	DPP-4i	DPP4	DrugBank; ChEMBL; TTD	Yes	DPP-4 inhibitor (comparator)
+empagliflozin	SGLT2i	SLC5A2	DrugBank; ChEMBL	Yes	SGLT2 inhibitor (comparator)
+dapagliflozin	SGLT2i	SLC5A2	DrugBank; ChEMBL	Yes	SGLT2 inhibitor (comparator)
+canagliflozin	SGLT2i	SLC5A2	DrugBank; ChEMBL	Yes	SGLT2 inhibitor (comparator)
+canagliflozin	SGLT2i	SLC5A1	DrugBank; ChEMBL	Yes	weak SGLT1 activity (comparator)
+metformin	biguanide	PRKAB1	literature (AMPK, indirect)	No (indirect)	AMPK activation (indirect; molecular target diffuse - VERIFY)
+metformin	biguanide	PRKAA1	literature (AMPK, indirect)	No (indirect)	AMPK catalytic subunit (indirect - VERIFY)
+insulin_glargine	insulin	INSR	DrugBank; ChEMBL	Yes	insulin receptor (comparator)
+insulin_glargine	insulin	IGF1R	DrugBank (secondary)	Yes	secondary IGF1R binding (comparator)
+pioglitazone	TZD	PPARG	DrugBank; ChEMBL; TTD	Yes	PPAR-gamma agonist (comparator, MASH-relevant)
