@@ -1,0 +1,14 @@
+# Large public raw data are NOT redistributed here — download from the accessions in README.
+*.gz
+*.pkl
+*.npy
+9606.protein.*
+GSE*_raw*.csv*
+GSE*_series_matrix*
+GSE*_rawcounts*
+GSE294630_processed_file*
+MRK_ENSEMBL*
+hgnc_complete_set*
+__pycache__/
+*.pyc
+.DS_Store
