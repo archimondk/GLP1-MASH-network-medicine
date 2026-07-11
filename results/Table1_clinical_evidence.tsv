@@ -1,0 +1,6 @@
+drug	key_trial	phase	population	primary_endpoint	result	interpretation
+semaglutide	ESSENCE (NCT04822181)	3	MASH with F2-F3 fibrosis (Part 1 n=800, 72 wk)	MASH resolution; fibrosis improvement	Resolution 62.9% vs 34.1% placebo; fibrosis improvement 37.0% vs 22.5% (both met)	Strong clinical support for translation
+semaglutide	Newsome et al. (NCT02970942)	2	NASH	NASH resolution without worsening fibrosis	Resolution up to 59% vs 17% placebo (significant); fibrosis improvement not significant	Positive early histologic signal
+tirzepatide	SYNERGY-NASH (NCT04166773)	2	MASH with F2-F3 fibrosis (n=190, 52 wk)	MASH resolution without worsening fibrosis	Up to 73.3% vs 13.2% placebo; fibrosis improvement up to ~59% vs 32.8%	Supports a class effect
+liraglutide	LEAN (NCT01237119)	2	NASH (n=52)	NASH resolution	~39% vs 9% placebo	Positive but small
+dulaglutide	e.g., NCT03648554 and related	4	NAFLD/MASH	Hepatic steatosis / liver enzymes (MRI-PDFF)	Reduced hepatic fat / enzymes	Weaker, surrogate-endpoint evidence

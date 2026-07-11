@@ -1,0 +1,15 @@
+drug	class	targets	z	p	z_LTO	p_LTO	expected	target_in_module
+firsocostat	direct ACC	ACACA;ACACB	-3.811	0.008	-2.483	0.046	direct	yes
+cenicriviroc	direct CCR2/5	CCR2;CCR5	-3.027	0.015	-1.698	0.1558	direct	yes
+lanifibranor	direct pan-PPAR	PPARA;PPARD;PPARG	-3.692	0.002	-1.651	0.1209	direct	yes
+aramchol	direct SCD1	SCD	-3.498	0.021	-1.513	0.2607	direct	yes
+elafibranor	direct PPARα/δ	PPARA;PPARD	-2.704	0.03	-1.46	0.1908	direct	yes
+obeticholic_acid	direct FXR	NR1H4	-2.963	0.031	-1.235	0.3556	direct	yes
+resmetirom	direct THR-β	THRB	-1.156	0.4136	-1.156	0.4136	direct	no
+selonsertib	direct ASK1	MAP3K5	-1.154	0.4086	-1.154	0.4086	direct	no
+pioglitazone	direct PPARγ	PPARG	-2.457	0.038	-0.673	0.6144	direct	yes
+insulin	reference INSR	INSR;IGF1R	-2.679	0.028	-1.446	0.2008	reference	yes
+metformin	systemic AMPK(ind.)	PRKAA1;PRKAB1	-0.386	0.5455	-0.386	0.5455	systemic	no
+tirzepatide	systemic GLP-1/GIP	GLP1R;GIPR	0.562	0.9111	0.562	0.9111	systemic	no
+semaglutide	systemic GLP-1	GLP1R	0.631	0.992	0.631	0.992	systemic	no
+empagliflozin	systemic SGLT2	SLC5A2	1.137	0.978	1.137	0.978	systemic	no

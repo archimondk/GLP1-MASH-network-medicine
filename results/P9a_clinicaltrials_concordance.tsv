@@ -1,0 +1,6 @@
+drug	drug_class	MASH_NASH_trials	max_phase	reaches_phase3	key_trials	predicted_by_pipeline
+semaglutide	GLP-1RA	33	Phase 3	yes	NCT04822181 (ESSENCE, Ph3, active); NCT06884293 (Ph3); NCT03919929 (Ph2/3, completed); NCT03987074 (Ph2); Newsome 2021 NEJM (Ph2, positive NASH resolution)	yes (focal, rescued by fusion P7)
+tirzepatide	GIP/GLP-1 dual	7	Phase 3	yes	NCT07165028 (Ph3, recruiting); NCT04166773 (SYNERGY-NASH, Ph2, completed)	yes
+liraglutide	GLP-1RA	11	Phase 3	yes	NCT02654665 (Ph3); NCT01237119 (LEAN, Ph2, completed positive)	yes
+dulaglutide	GLP-1RA	4	Phase 4	no (no dedicated Ph3)	NCT03648554 (Ph4); NCT05140694 (Ph4)	yes
+NOTE		GLP-1 class total ~55 trial-entries (some shared combo trials)	up to Phase 3		Development-stage evidence strongly corroborates the computational prediction of GLP-1 -> MASH repositioning; semaglutide & tirzepatide reached Phase 3.

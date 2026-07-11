@@ -1,0 +1,10 @@
+metric	value
+signature_genes	460
+spearman_all_perm_p	-0.261 (p=0.0005)
+one_to_one_genes	460
+spearman_1to1_perm_p	-0.261 (p=0.0005)
+disease_up_mean_drug_lfc	-0.082
+disease_down_mean_drug_lfc	0.048
+disease_up_frac_lowered	0.702
+disease_down_frac_raised	0.529
+MannWhitney_up_vs_down_p	1.60e-07

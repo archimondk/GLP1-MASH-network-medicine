@@ -1,0 +1,7 @@
+drug	class	prox_z	prox_z_LTO	func_rho	func_sample_p	func_dataset
+semaglutide	incretin	0.631	0.631	-0.157	0.1524	GSE294630
+obeticholic_acid	comparator	-2.963	-1.235	0.162	0.9795	GSE290235
+cenicriviroc	comparator	-3.027	-1.698	0.027	0.6772	GSE290237
+pioglitazone	comparator	-2.457	-0.673	-0.079	0.0935	GSE290237
+tirzepatide	incretin	0.562	0.562	-0.137	0.0655	GSE246221
+resmetirom	comparator	-1.156	-1.156	0.006	0.5037	GSE310831

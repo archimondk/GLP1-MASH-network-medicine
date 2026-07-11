@@ -1,0 +1,4 @@
+analysis	signature	n_genes	rho_obs	sample_label_perm_p
+internal drug-side (GSE294630)	spectrum	899	-0.2212	0.1299
+internal drug-side (GSE294630)	F3-F4	922	-0.2259	0.1204
+external disease-side (GSE162694, age/sex OLS)	advanced F3-F4	595	-0.1683	0.08

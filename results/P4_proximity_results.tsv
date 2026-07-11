@@ -1,0 +1,17 @@
+drug	class	targets	n	dc	zmu	z	p
+insulin_glargine	insulin	INSR;IGF1R	2	0.5	1.56	-2.679	0.028
+pioglitazone	TZD	PPARG	1	0.0	1.349	-2.457	0.038
+sitagliptin	DPP-4i	DPP4	1	1.0	1.628	-1.154	0.3417
+linagliptin	DPP-4i	DPP4	1	1.0	1.628	-1.154	0.3417
+saxagliptin	DPP-4i	DPP4	1	1.0	1.628	-1.154	0.3417
+GLP1R_GIPR_signaling	incretin_signaling	GLP1R;GIPR;GNAS;ADCY6;PRKACA;PRKAR1A;CREB1;RAPGEF3;PDX1;INS	10	1.5	1.63	-0.744	0.3317
+metformin	biguanide	PRKAB1;PRKAA1	2	1.5	1.647	-0.39	0.5445
+canagliflozin	SGLT2i	SLC5A2;SLC5A1	2	2.5	2.292	0.466	0.8551
+tirzepatide	GIP/GLP-1_dual	GLP1R;GIPR	2	2.0	1.775	0.562	0.9111
+semaglutide	GLP-1RA	GLP1R	1	2.0	1.667	0.631	0.992
+liraglutide	GLP-1RA	GLP1R	1	2.0	1.667	0.631	0.992
+dulaglutide	GLP-1RA	GLP1R	1	2.0	1.667	0.631	0.992
+exenatide	GLP-1RA	GLP1R	1	2.0	1.667	0.631	0.992
+lixisenatide	GLP-1RA	GLP1R	1	2.0	1.667	0.631	0.992
+empagliflozin	SGLT2i	SLC5A2	1	3.0	2.273	1.137	0.978
+dapagliflozin	SGLT2i	SLC5A2	1	3.0	2.273	1.137	0.978

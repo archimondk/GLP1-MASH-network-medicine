@@ -1,0 +1,3 @@
+analysis	n_genes	case_n	control_n	rho_obs	sample_label_perm_p
+internal NASH (GSE294630)	916	25	27	-0.2191	0.1209
+external NAS>=4 (GSE162694, age/sex OLS)	95	53	31	-0.3626	0.0050

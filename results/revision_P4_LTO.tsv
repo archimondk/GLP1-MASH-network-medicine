@@ -1,0 +1,17 @@
+drug	label	targets_in_module	dc_orig	z_orig	p_orig	dc_LTO	z_LTO	p_LTO
+insulin_glargine		9606.ENSP00000303830	0.5	-2.628	0.0237	1.0	-1.421	0.2185
+sitagliptin		-	1.0	-1.135	0.3496	1.0	-1.135	0.3496
+linagliptin		-	1.0	-1.135	0.3496	1.0	-1.135	0.3496
+saxagliptin		-	1.0	-1.135	0.3496	1.0	-1.135	0.3496
+GLP1R_GIPR_signaling		-	1.5	-0.744	0.3071	1.5	-0.744	0.3071
+pioglitazone		9606.ENSP00000287820	0.0	-2.48	0.035	1.0	-0.666	0.6242
+metformin		-	1.5	-0.385	0.5493	1.5	-0.385	0.5493
+canagliflozin		-	2.5	0.49	0.8639	2.5	0.49	0.8639
+tirzepatide		-	2.0	0.555	0.9089	2.0	0.555	0.9089
+semaglutide		-	2.0	0.644	0.9938	2.0	0.644	0.9938
+liraglutide		-	2.0	0.644	0.9938	2.0	0.644	0.9938
+dulaglutide		-	2.0	0.644	0.9938	2.0	0.644	0.9938
+exenatide		-	2.0	0.644	0.9938	2.0	0.644	0.9938
+lixisenatide		-	2.0	0.644	0.9938	2.0	0.644	0.9938
+empagliflozin		-	3.0	1.121	0.975	3.0	1.121	0.975
+dapagliflozin		-	3.0	1.121	0.975	3.0	1.121	0.975

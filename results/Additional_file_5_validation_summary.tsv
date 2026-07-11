@@ -1,0 +1,6 @@
+cohort	contrast	signature_genes	signature_spearman	permutation_p	genomewide_spearman	up_lowered%/down_raised%
+GSE135251 (internal)	NAFLD-spectrum vs control	576	-0.261	5e-4	-0.155	70/53
+GSE135251 (internal)	NASH vs control	581	-0.262	5e-4	-0.161	69/52
+GSE135251 (internal)	advanced F3-F4 vs control	589	-0.306	5e-4	-0.186	73/60
+GSE162694 (external)	NASH (F0-F4) vs control	35	-0.057	0.39 (ns; few DEGs)	-0.350	60/67
+GSE162694 (external)	advanced F3-F4 vs control	938	-0.374	5e-4	-0.333	75/59

@@ -1,0 +1,16 @@
+drug	targets	n_targets	targets_in_module	proximity_z	proximity_p	LTO_z	LTO_p
+canagliflozin	SLC5A2;SLC5A1	2	no	0.466	0.8551		
+dapagliflozin	SLC5A2	1	no	1.137	0.978		
+dulaglutide	GLP1R	1	no	0.631	0.992		
+empagliflozin	SLC5A2	1	no	1.137	0.978		
+exenatide	GLP1R	1	no	0.631	0.992		
+insulin_glargine	INSR;IGF1R	2	no	-2.679	0.028		
+linagliptin	DPP4	1	no	-1.154	0.3417		
+liraglutide	GLP1R	1	no	0.631	0.992		
+lixisenatide	GLP1R	1	no	0.631	0.992		
+metformin	PRKAB1;PRKAA1	2	no	-0.39	0.5445		
+pioglitazone	PPARG	1	yes	-2.457	0.038	-0.666	0.6242
+saxagliptin	DPP4	1	no	-1.154	0.3417		
+semaglutide	GLP1R	1	no	0.631	0.992	0.644	0.9938
+sitagliptin	DPP4	1	no	-1.154	0.3417		
+tirzepatide	GLP1R;GIPR	2	no	0.562	0.9111		

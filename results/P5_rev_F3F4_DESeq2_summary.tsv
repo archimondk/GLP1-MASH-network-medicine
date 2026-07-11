@@ -1,0 +1,10 @@
+metric	value
+shared_genes	11251
+signature_genes	922
+spearman_all	-0.1851
+p_all	2.70e-87
+spearman_signature	-0.2259
+p_signature	3.92e-12
+reversal_perm_p	0.0005
+frac_diseaseUP_downByDrug	0.733
+frac_diseaseDOWN_upByDrug	0.498

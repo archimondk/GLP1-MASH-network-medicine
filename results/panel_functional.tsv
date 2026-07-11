@@ -1,0 +1,7 @@
+drug	dataset	drug_n	veh_n	sig_genes	functional_rho	sample_label_p	up_lowered_frac
+semaglutide	GSE294630	25	27	1220	-0.157	0.1524	0.675
+obeticholic_acid	GSE290235	16	8	1218	0.162	0.9795	0.559
+cenicriviroc	GSE290237	8	8	1218	0.027	0.6772	0.34
+pioglitazone	GSE290237	8	8	1218	-0.079	0.0935	0.464
+tirzepatide	GSE246221	13	13	1219	-0.137	0.0655	0.656
+resmetirom	GSE310831	4	4	1204	0.006	0.5037	0.714
