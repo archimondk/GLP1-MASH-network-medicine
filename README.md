@@ -21,6 +21,7 @@ An interpretable network-medicine analysis of GLP-1 receptor agonists (semagluti
 code/       analysis scripts (network proximity, DESeq2 reversal, sample-label permutation, multi-drug panel, figures)
 results/    small derived tables (proximity, reversal, panel, robustness, module gene lists, additional-file tables)
 figures/    Figures 1-7 (PNG)
+additional_files/  manuscript Additional files 1-6 and Supplementary Fig. S1
 requirements.txt   Python environment
 LICENSE     MIT
 ```
